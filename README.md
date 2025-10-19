@@ -6,4 +6,7 @@ https://sites.google.com/view/c0ntr0l/home
 
 A high quality unblocked game site made completely on google sites with tons of games, proxies, exploits and much more!
 
-1.4 Has Released!
+Last Version: 1.6
+
+This site has been deprecated and will not recieve any updates or additional support, a new site might be created eventually
+(stop asking for C0NTR0L V2)
