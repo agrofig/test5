@@ -8,5 +8,4 @@ A high quality unblocked game site made completely on google sites with tons of 
 
 Last Version: 1.5
 
-This site has been deprecated and will not recieve any updates or additional support, a new site might be created eventually
-(stop asking for C0NTR0L V2)
+This site has been deprecated and will not recieve any updates or additional support, the new site is Elipson which the repository can be visted here: https://github.com/796573/Elipson
